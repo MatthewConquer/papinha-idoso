@@ -76,12 +76,32 @@ página do ângulo de pressão.
 
 ---
 
+## 🔴 Riscos abertos após a Fase 2
+
+### R1 — Disposição a pagar (MAIOR INCERTEZA DO PROJETO)
+7 de 8 infoprodutos do nicho têm **zero avaliação**; os únicos com tração são para **cuidador
+profissional**. Em contraste, 1 SKU de suplemento físico tem **5.127 avaliações**.
+Não está decidido se é gap de execução ou mercado que não compra informação.
+**Teste antes de investir em produto** — ver `06-decisoes-pos-fase2.md` §9.
+
+### R2 — Promessa da sonda é bloqueante
+"Evitar a sonda" é o desejo mais forte medido (76/573) **e** promessa de desfecho clínico que
+não podemos entregar, sustentar ou anunciar. Ver `06-decisoes-pos-fase2.md` §5.2 para as
+formulações permitidas.
+
+### R3 — Biblioteca de Anúncios da Meta não verificada
+RQ-07 está atendido em 5 superfícies orgânicas, mas **não** contra anúncios pagos ativos.
+É o mesmo teste que resolve R1.
+
+### R4 — Buraco de autoridade agravou
+0 de 8 concorrentes tem autoridade clínica assinada. Deixou de ser diferencial e virou
+**o maior buraco de conversão do nicho** — e a maior oportunidade.
+
 ## Próxima ação
 
-**Fase 2** — `espionagem-organica-mvt`
+**Gate 1** — `validador-checklist-100k`, precedido de:
+1. Varredura da Biblioteca de Anúncios da Meta (resolve R1 e R3)
+2. Decisão sobre o teste de dor de R$100–200
+3. Encaminhamento do nutricionista/fono (R4)
 
-Objetivos, em ordem de valor:
-1. Confirmar ou derrubar a hipótese de renomeação (pendência #3)
-2. Capturar o vocabulário real da persona em grupos de cuidadores
-3. Verificar qual dos 5 ângulos aparece com mais força na voz real
-4. Fechar os 2 pontos provisórios do Filtro 1 (pendência #4)
+**Pendências de pesquisa 1–4 da Fase 1: todas resolvidas.** Ver `06-decisoes-pos-fase2.md`.
