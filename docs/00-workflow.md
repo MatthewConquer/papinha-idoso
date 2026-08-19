@@ -11,7 +11,7 @@ Barato matar aqui; caro matar depois de produzir.
 | **1** | **DNA da Oferta** — 3 filtros MVT | `diagnosticador-filtros-mvt` | ✅ Concluída → `01-dna-oferta.md` |
 | **1.5** | Dimensionamento de mercado | pesquisa direta | ✅ Concluída → `02-tamanho-mercado.md` |
 | **1.6** | Arquitetura de módulos por condição | pesquisa direta | ✅ Concluída → `03-arquitetura-modulos.md` |
-| **2** | Realidade de mercado | `espionagem-organica-mvt` → `extrator-tabela-concepcao` → `detector-oceano-azul` | ⬜ Próxima |
+| **2** | Realidade de mercado | **Delegada** — briefing em `docs/briefings/fase2-pesquisa-organica.md`, executado em ambiente com rede aberta. Retorno alimenta Fase 3 | 🔵 Delegada |
 | **3** | 🚧 **GATE 1** — validação da concepção | `validador-checklist-100k` | ⬜ |
 | **4** | Persona a fundo (Framework Pesquisa 2.0) | `pesquisador-persona-profundo` | ⬜ |
 | **5** | Diferenciação e embalagem | `gerador-mapa-vantagem` → `seletor-pilares-modelagem` → `recomendador-formato-mvt` | ⬜ |
@@ -38,3 +38,14 @@ Barato matar aqui; caro matar depois de produzir.
 - `scanner-concepcoes-quentes` foi **removido do fluxo** por decisão do operador.
 - Fase 2 depende de fontes orgânicas (Reddit, YouTube, Trends, TikTok). Se envolver Apify,
   a política de key única (`apify-rotator`) vale: uma key ativa por vez, troca manual.
+
+## Nota sobre execução da Fase 2
+
+O ambiente remoto desta sessão bloqueia egress (403 no proxy para YouTube, Google Trends,
+Reddit, marketplaces). A Fase 2 foi **delegada** a uma instância de Claude Code com rede
+aberta, via `docs/briefings/fase2-pesquisa-organica.md`.
+
+O relatório de retorno (`relatorio-fase2-espionagem-organica.md`) é o input da Fase 3.
+
+⚠️ **Apify:** removido do fluxo por decisão do operador. A remoção precisa ser feita no
+claude.ai (Configurações → Skills) — apagar em disco não persiste, o sync restaura.
