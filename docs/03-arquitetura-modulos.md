@@ -171,3 +171,70 @@ cuidador chegar na página e não encontrar o caso dele.
 - [Manual de Dietas do ICESP](https://editais.icesp.org.br/uploads/EDITAL%20178-217%20-%20ANEXO%2001%20-%20Manual%20de%20Dietas%20ICESP.pdf)
 - [Amidos de baixo índice glicêmico: revisão sistemática](https://static.even3.com/anais/1108711.pdf?v=638882937177321191)
 - [Índice glicêmico — Hospital Israelita Albert Einstein](https://www.einstein.br/n/vida-saudavel/indice-glicemico-o-que-e-e-quais-alimentos-tem-indice-alto-medio-e-baixo)
+
+---
+
+# Formato de Entrega e Unidade de Consumo
+
+> Decidido: 2026-08-19
+
+## A unidade é a marmita da semana, não o prato do dia
+
+A persona **já cozinha em lote toda sexta-feira** — não é preferência, é o que a rotina comporta.
+Produto que entrega "receita do dia" pede mudança de comportamento. Produto que entrega "o
+sistema da marmita da semana" se encaixa no que ela já faz.
+
+**Princípio:** nunca pedir pra persona mudar a rotina. Encaixar na rotina que existe.
+
+## Mas não é marmita pronta — é componente congelado
+
+Ela não congela 14 marmitas montadas. Congela **componentes em porção**:
+
+| Bandeja | Conteúdo |
+|---|---|
+| Proteínas | frango desfiado, patinho moído, peixe |
+| Bases | abóbora, mandioquinha, batata-doce |
+| Legumes | cenoura, espinafre, chuchu, beterraba |
+
+**3 proteínas × 3 bases × 4 legumes = 36 combinações** de uma sessão de fogão.
+Montagem no prato em ~4 minutos.
+
+### Por que isso resolve quatro problemas de uma vez
+
+1. **Cor e sabor preservados** — cada componente mantém identidade (não foi tudo junto pro
+   liquidificador). Ataca a monotonia sensorial, que é a causa real da recusa alimentar
+2. **Adaptação por condição na montagem** — mesma bandeja, montagem diferente. Se a mãe é
+   diabética e o pai é hipertenso, **um lote atende os dois**
+3. **Zero decisão às 11h da manhã** — a decisão foi tomada no domingo
+4. **Cobre 4 das 10 características MVT** — economia de tempo, praticidade, organização,
+   ferramental
+
+## Terceira camada: o mapa de congelamento
+
+**Purê não congela igual.** Esta é a camada técnica que dá lastro ao mecanismo:
+
+- Purê de **batata** congela mal — amido retrograda, água separa, descongela granuloso
+- **Abóbora, mandioquinha, batata-doce, cenoura** congelam bem
+- Purês com muito **leite ou creme** tendem a talhar no descongelamento
+- Carne **desfiada e moída** aguenta bem
+
+Metade das receitas que ela acharia no Google **não sobrevive ao congelamento** — e ela
+descobre na terça, com a marmita estragada e o idoso sem almoço.
+
+⚠️ **Pendência:** comportamentos acima são bem estabelecidos, mas a tabela definitiva
+(validade, temperatura de reaquecimento) precisa ser testada na produção do conteúdo.
+Não publicar tabela de validade sem validar.
+
+## "Marmita" tem dignidade que "papinha" destrói
+
+Marmita é o que trabalhador come. Papinha é o que bebê come. Mesma comida, significado social
+oposto. E "marmita" é palavra da **própria persona** — veio da observação original do operador.
+
+Reforça o ponto crítico #1 (`01-dna-oferta.md`) e sugere direção:
+**a promessa não é papinha, é a marmita da semana.**
+
+## Mecanismo em uma frase
+
+> **Cozinha uma vez. Monta a semana inteira. Sem repetir prato, sem virar purê cinza.**
+
+Três camadas: sistema de lote → componentes separados → mapa de congelamento e montagem.
