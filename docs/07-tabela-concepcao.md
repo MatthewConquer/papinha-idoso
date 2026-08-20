@@ -200,3 +200,11 @@ passou por isso se reconhece — mas nunca como filtro na primeira linha.
 2. **Campo 18** carrega a hipótese de infantilização, que o campo **não confirmou em português**
    (8 menções de dignidade em 271). Mantido por coerência com o campo 8, mas é o item mais frágil.
 3. **Subnicho (campo 3)** ainda contém "marmita" no título do documento. Se o nome mudar, muda junto.
+
+---
+
+## Regra de comunicação
+
+Como a oferta fala de condição de saúde está definido em `09-regras-comunicacao.md`.
+A linha: **prometa o que a comida faz, não o que vai acontecer com ela.** A condição
+É nomeada — nomear público não é alegação clínica.

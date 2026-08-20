@@ -90,8 +90,10 @@ sugira desfecho clínico.
 
 ## Regras de comunicação (invioláveis)
 
-1. **Descreva o conteúdo, não prometa o desfecho.**
-   ✅ "Bloco Sem Açúcar — 18 marmitas" · ❌ "Receitas que tratam diabetes"
+1. **Prometa o que a comida faz, não o que vai acontecer com ela.**
+   ✅ "A fibra segura a subida da glicose" · ❌ "Normaliza a glicemia dela"
+   **A condição é nomeada** (DIABETES, PRESSÃO ALTA). Semáforo completo em
+   `09-regras-comunicacao.md` — obrigatório antes de escrever copy.
 2. **Condição é composição e ângulo de criativo, nunca promessa de hero.**
 3. **O inimigo é a repetição, não o liquidificador.**
    ✅ *"Ela come a mesma coisa todo dia?"* · ❌ *"Você bate tudo no liquidificador?"*

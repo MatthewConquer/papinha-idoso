@@ -20,11 +20,12 @@ Operação de **infoproduto digital low ticket** seguindo a metodologia **MVT (M
 3. **`diagnosticador-filtros-mvt` é ponto de entrada obrigatório** de qualquer nova
    concepção. Já rodou para esta — resultado em `docs/01-dna-oferta.md`.
 
-4. **Nicho adjacente à saúde.** Duas consequências permanentes:
-   - Toda copy ataca por **rotina e praticidade**, nunca por condição médica nomeada.
-     ("a marmita da semana", não "resolva a disfagia")
-   - Revisão por nutricionista é **requisito estrutural**, não diferencial de marketing.
-     Ver `docs/04-pendencias.md`.
+4. **Nicho adjacente à saúde.** Consequências permanentes:
+   - **A condição É nomeada na copy** (DIABETES, PRESSÃO ALTA…) — decisão do operador.
+     A regra é: **prometa o que a comida faz, não o que vai acontecer com ela.**
+     Semáforo completo em `docs/09-regras-comunicacao.md` — leitura obrigatória antes de
+     escrever qualquer copy.
+   - Insuficiência renal fica fora do produto, com aviso explícito.
 
 5. **Não inventar número.** Toda estimativa de mercado neste repo carrega fonte e nível de
    confiança. Onde o dado não existe, está marcado como pendência — não preenchido por chute.
