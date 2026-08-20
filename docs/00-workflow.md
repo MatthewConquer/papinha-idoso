@@ -15,7 +15,7 @@ Barato matar aqui; caro matar depois de produzir.
 | **3** | 🚧 **GATE 1** — validação da concepção | `validador-checklist-100k` | ⬜ **Próxima** — ver ações pendentes em `06-decisoes-pos-fase2.md` §9 |
 | **4** | Persona a fundo (Framework Pesquisa 2.0) | `pesquisador-persona-profundo` | ⬜ |
 | **5** | Diferenciação e embalagem | `gerador-mapa-vantagem` → `seletor-pilares-modelagem` → `recomendador-formato-mvt` | ⬜ |
-| **6** | Oferta completa | `estruturador-oferta-mvt` → `gerador-bonus-mvt` → `gerador-orderbumps-mvt` | ⬜ |
+| **6** | Oferta completa | `estruturador-oferta-mvt` + `gerador-bonus-mvt` | ✅ → `08-tabela-oferta.md` |
 | **7** | Matemática antes de gastar | `simulador-funil-ticket` + `calculadora-linha-base-diagnosticador` | ⬜ |
 | **8** | 🚧 **GATE 3** — auditoria final | `validador-mvt-10-caracteristicas` | ⬜ |
 | **9** | Saída pra produção | `gerador-briefings-criativos` + `gerador-mockup` + `gerador-prompt-seedance` | ⬜ |
