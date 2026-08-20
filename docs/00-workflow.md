@@ -17,7 +17,7 @@ Barato matar aqui; caro matar depois de produzir.
 | **5** | Diferenciação e embalagem | `gerador-mapa-vantagem` → `seletor-pilares-modelagem` → `recomendador-formato-mvt` | ⬜ |
 | **6** | Oferta completa | `estruturador-oferta-mvt` + `gerador-bonus-mvt` | ✅ → `08-tabela-oferta.md` |
 | **7** | Matemática antes de gastar | `simulador-funil-ticket` + `calculadora-linha-base-diagnosticador` | ⬜ |
-| **8** | 🚧 **GATE 3** — auditoria final | `validador-mvt-10-caracteristicas` | ⬜ |
+| **8** | 🚧 **GATE 3** — auditoria final | `validador-mvt-10-caracteristicas` | 🟡 **85/100 — aprovada com ressalvas** → `10-validacao-mvt.md`. Trava em produção visual |
 | **9** | Saída pra produção | `gerador-briefings-criativos` + `gerador-mockup` + `gerador-prompt-seedance` | ⬜ |
 
 ## Os 3 gates

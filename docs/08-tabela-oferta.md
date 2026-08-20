@@ -34,11 +34,16 @@ nome (colide com fitness). **"Marmita" segue como mecanismo dentro da página.**
 | 1 | **O Cardápio das 24 Semanas** | 168 dias montados, prato por prato | PDF navegável, 1 pág/semana | R$ 97 |
 | 2 | **As 24 Listas de Compras** | Ela não pensa no mercado. Organizada por setor | PDF imprimível | R$ 37 |
 | 3 | **A Matriz das Combinações** | O motor da variedade: 3 proteínas × 3 bases × 4 legumes | Tabela visual, 1 pág | R$ 37 |
-| 4 | **O Mapa do Congelamento** | O que sobrevive ao freezer + etiquetas imprimíveis | Tabela de consulta | R$ 27 |
-| 5 | **O Guia da Montagem** | Como montar o prato pra parecer comida | Guia visual com fotos | R$ 19 |
+| 4 | **O Mapa do Congelamento** | O que sobrevive ao freezer, etiquetas imprimíveis e **o mínimo pra começar** (quantos potes, que tamanho, alternativa com saco zip) | Tabela de consulta | R$ 27 |
+| 5 | **O Guia da Montagem** | Como montar o prato pra parecer comida + **contador dos dias em que o prato voltou vazio** | Guia visual com fotos | R$ 19 |
 
 **Sequência:** Matriz (entender) → Lista (comprar) → Mapa (preparar) → Guia (servir) → Cardápio (repetir)
 **Tempo até estar operando: menos de 30 minutos de leitura.**
+
+> **Linha obrigatória na abertura do bloco de composição da página:**
+> *"Você só precisa abrir dois arquivos pra começar: o Cardápio e a Lista da Semana 1.
+> O resto é consulta."*
+> Reposiciona 20 peças de "muita coisa pra fazer" para "muita coisa inclusa".
 
 ## 3b · OS 7 BLOCOS POR CONDIÇÃO — R$ 97 · exclusivo do Plano Completo
 
@@ -150,7 +155,7 @@ crônicas**, a chance de precisar de pelo menos um bloco é altíssima.
 
 | # | Benefício | Dor/desejo |
 |---|---|---|
-| **1** 🎯 | **Nunca mais decida o que fazer** — 168 dias já escolhidos | "Eu não sei mais o que fazer" |
+| **1** 🎯 | **21 decisões por semana viram 1** — 168 dias já escolhidos | "Eu não sei mais o que fazer" + economia de tempo |
 | **2** 🎯 | **Sirva um prato diferente todo dia, sem cozinhar todo dia** | Variedade sem esforço extra |
 | **3** 🎯 | **Pare de jogar comida fora** — saiba o que congela e o que não | Perda de comida e dinheiro |
 | 4 | **Vá ao mercado com a lista pronta**, organizada por setor | Esforço de decisão |
@@ -160,6 +165,23 @@ crônicas**, a chance de precisar de pelo menos um bloco é altíssima.
 | 8 | **Gaste menos que meia lata de suplemento — e só uma vez** | Dor econômica |
 
 🎯 = headline de criativo
+
+## 7b · MATEMÁTICA DO TEMPO
+
+Bloco obrigatório na página. A metodologia é explícita: erra quem mostra **quanto conteúdo tem**
+em vez de **quanto tempo poupa**. Hoje a oferta comunica 24 semanas, 168 dias e 20 peças — volume,
+não tempo.
+
+```
+SEM O CARDÁPIO MACIO              COM O CARDÁPIO MACIO
+21 decisões por semana        →   1 decisão por semana
+21 preparos                    →   1 sessão de fogão
+lista feita na correria        →   lista pronta no celular
+"o que eu faço hoje?"          →   já está escrito
+```
+
+⚠️ **Preencher com número medido na produção**, nunca estimado. Ex.: cronometrar a montagem de
+um prato a partir de componentes congelados e usar o número real.
 
 ## 8 · MATEMÁTICA DO TICKET
 
